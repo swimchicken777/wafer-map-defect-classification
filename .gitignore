@@ -1,0 +1,26 @@
+.DS_Store
+    Thumbs.db
+    Desktop.ini
+    .idea/
+    .vscode/
+    .env
+    .env.*
+    *.pem
+    *.key
+    *.p12
+    *.pfx
+    *.keystore
+    local.properties
+    __pycache__/
+    *.py[cod]
+    .venv/
+    .ipynb_checkpoints/
+    node_modules/
+
+*.pkl
+*.mat
+*.h5
+*.keras
+*.npy
+*.npz
+data/
